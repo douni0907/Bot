@@ -6,10 +6,10 @@
     "pages": 3
   },
   "notify": {
-    "mention_type": "everyone",
+    "mention_type": "d0_uni1",
     "include_keywords": [],
     "exclude_keywords": [],
-    "embed_color": "#5EC6D8",
+    "embed_color": "히요",
     "show_preview": true,
     "preview_length": 120
   },
